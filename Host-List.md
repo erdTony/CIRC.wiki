@@ -3,8 +3,87 @@
 Revised 25-Sep-16
 
 | | Name | Machine | Comments | MAC Address | IP |
-|-|------|---------|----------|-------------|----|
-|A|Avondale|Lenovo Laptop|(temporary)|`B8:1E:A4-78:4E:DB`|129|
-| |Ascot|TBD|No Comment|TBD|TBD|
+|-|------|---------|----------|-------------|---:|
+|A| Avondale | Lenovo Laptop | (temporary) |`B8:1E:A4-78:4E:DB`|*129*|
+|B| Baylands | 
+|C| Cajon | HP Color Deskjet | |`FC:3F:DB-DD:A3:9F`| 91
+|D| Disney | Dell Desktop | (Hoss’ old) |   | 16
+|E| ElToro | Alexa Echo Show | |`AC:41:6A-67:30:FA`| 51
+|F| Fontana | 
+|G| Gardena | BEC Gateway | tony:adminotto wifi:5EB3E4E9 |`60:03:47-54:13:EE`| 1
+|H| Hales | HP EliteDesk 600 | Lubuntu Hypervisor |`C8:D3:FF:A4:21:9C`| 10
+| | Hussets | | Ubuntu Studio Development | | 101
+| | Hanford | | Windows 10 Development | | 102
+| | Hangtown | | Windows 11 Development   |   | 103 |  
+|I| Indianapolis |
+|J| Joliet |   |   |   |  
+|K| Kokomo | Chromebook |   |   |  
+|L| Loudon | HP EliteDesk 600 | (old) |   |  
+|M| Manzanita |   |   |   |  
+|N| Nazareth | Fire tablet | Dev Doc Reader (Rose’s) |`10:AE:60-7F:B7:FB`| 143
+|O| Ontario | Lenovo Laptop | (future) |`B8:1E:A9-78:4E:DB`| 121
+| |Oskaloosa |   |   |  
+| |Orlando |   |   |  
+|P| Pocono | Samsung Galaxy A16 |   |`82:5C:43-0F:72:FD | 162
+|Q| Quechan | Qukenk D105 tablet | 8GB-RAM 64GB And14 Wi5 |`9C:34:DB-04:AA:71`| 142
+|R| Richmond | Nokia G4 5G phone |   |   | 163
+|S| Sears |
+|T| Trenton | T-Mobile RAV6 phone |   |   | 161
+|U| Umatilla | Roku Ultra 6400-X tv |   |`84:EA:ED-14:79:EA`| 61
+|V| Villeneuve | Veido T12 tablet | 2GB-RAM 32GB And10 Wi2 |`B4:AD:1E-37:53:35`| 141
+|W| Winterhaven | Weather Sensor |   |   | 82
+| |Winchester | Weather Console |   |   | 81
+|X| Xenia |   |  |   |  
+|Y| Yuma | Samsung A15 |   |   | 164
+|Z| Zandvoort |   |   |   |  
+|  |  |  | | DHCP 180-199 | 180+
 
 
+**Race Tracks & Towns:**
+Ahmadi
+Albert
+Algarve
+Aragon
+Bahrain
+Baku
+Catalunya
+Chang
+COTA
+Dubai
+Evergreen
+Fernanda
+Ferrari
+Francorchamps
+Fuji
+Hockenheim
+Igora
+Jeddah
+LasVegas
+Lusail
+MagnyCours
+MarinaBay
+Miami
+Monaco
+Monza
+Mugello
+Nieto
+Nurburgring
+Petronas
+RedBull
+Richard
+Rodriguez
+Shanghai
+Silverstone
+Spa
+Tuzla
+YasMarina
+Yeongam
+
+**Race Drivers:**
+Foyt
+
+**Mountains:**
+Haney
+Saddle
+Shasta
+Soldier
