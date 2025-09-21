@@ -19,7 +19,7 @@ Revised 25-Sep-16
 |J| Joliet |   |   |   |  
 |K| Kokomo | Chromebook |   |   |  
 |L| Loudon | HP EliteDesk 600 | (old) |   |  
-|M| Manzanita |   |   |   |  
+|M| Manzanita | Lubu Wireshark Laptop  |Michael's   |   |TBD 
 |N| Nazareth | Fire tablet | Dev Doc Reader (Rose’s) |`10:AE:60-7F:B7:FB`| 143
 |O| Ontario | Lenovo Laptop | (future) |`B8:1E:A9-78:4E:DB`| 121
 | |Oskaloosa |   |   |  
