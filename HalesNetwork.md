@@ -31,4 +31,21 @@ For Hales-itself (and other Ubuntu-based hosts):
 
 _NOTE: Gateway4 is depricated. Address as a Default Route instead_
 
+## OpenSSH Server
+
+Reference: [nixCraft](https://www.cyberciti.biz/faq/ubuntu-linux-install-openssh-server/)
+
+* $ `sudo apt-get install openssh-server`
+* $ `sudo systemctl enable ssh`
+* $ `sudo systemctl start ssh`
+* $ `sudo systemctl status ssh` _To Test_
+
+Pass SSH (Port 22) through firewall:
+
+* $ `sudo ufw allow ssh`
+* $ `sudo ufw enable`
+* $ `sudo ufw status` _To Test_
+
+
+
 
