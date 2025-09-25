@@ -1,4 +1,5 @@
 ## EIRC CIRC Wiki
+[Home](Home)
 # Hales Network Setup
 
 ## Fixed IP Addresses
