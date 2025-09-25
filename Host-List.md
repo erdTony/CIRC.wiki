@@ -12,7 +12,7 @@ Revised 25-Sep-16
 |F| Fontana | 
 |G| Gardena | BEC Gateway | tony:adminotto wifi:5EB3E4E9 |`60:03:47-54:13:EE`| 1
 |H| Hales | HP EliteDesk 600 | Lubuntu Hypervisor |`C8:D3:FF:A4:21:9C`| 10
-| | Hussets | | Ubuntu Studio Development | | 101
+| | Husets | | Ubuntu Studio Development | | 101
 | | Hanford | | Windows 10 Development | | 102
 | | Hangtown | | Windows 11 Development   |   | 103 |  
 |I| Indianapolis |
