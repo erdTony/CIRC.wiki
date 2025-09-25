@@ -46,6 +46,13 @@ Pass SSH (Port 22) through firewall:
 * $ `sudo ufw enable`
 * $ `sudo ufw status` _To Test_
 
+Try on another *nix/*BSD system:
+
+* $ `ssh ftp@192.168.2.12`
+* Password: ftp
+* $ `exit` _When finished_
+
+
 
 
 
