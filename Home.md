@@ -12,4 +12,5 @@ for research and development of EclipseIR's facial recognition engine.
 ## Alphabetical
 
 * [Host List](Host%20List)
+* [Network Setup](HalesNetwork)
 
