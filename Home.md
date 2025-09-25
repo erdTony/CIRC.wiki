@@ -6,5 +6,5 @@
 
 ## Alphabetical
 
-* [HostList](HostList)
+* [Host List](Host List)
 
