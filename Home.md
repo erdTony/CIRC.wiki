@@ -7,7 +7,7 @@ for research and development of EclipseIR's facial recognition engine.
 
 ## Hales VM Server
 
-* [Network Setup][HalesNetwork]
+* [Network Setup](HalesNetwork)
 
 ## Alphabetical
 
