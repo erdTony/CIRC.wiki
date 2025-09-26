@@ -7,6 +7,10 @@ for research and development of EclipseIR's facial recognition engine.
 ## Hales VM Server
 
 * [Network Setup](HalesNetwork)
+  * Fixed IP Address
+  * OpenSSH & UFW (Firewall)
+  * [RustDesk Server](HalesRustServer)
+
 
 ## Alphabetical
 
