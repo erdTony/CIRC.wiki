@@ -53,19 +53,27 @@ Try on another *nix/*BSD system:
 * Password: ftp
 * $ `exit` _When finished_
 
-
-
 ## Attach 1TB Share
 
 * $ `lsblk` _List Block Devices to find USB drive_
 * Identified `sdb` USB device with shared partition `sdb2`
 * $ `sudo mkdir /mnt/usb_sdb2`
-* $ `sudo mount /dev/sdb2 /mnt/usb_sdb2`
-
-
-
+* $ `sudo mount /dev/sdb2 /mnt/USB1TShareA`
 
 ## SMBD & NFS Sharing
 
-
+* $ `sudo apt install samba acl`
+* $ `cd /etc/samba`
+* $ `sudo cp smb.conf smb.conf.001`
+* $ `sudo nano smb.conf`
+* Change: `workgroup = CIRCnet`
+* Add:
+```
+[local1A]
+  comment = Samba on Hales Ubuntu Host
+  path = /mnt/USB1TShareA
+  readonly = no
+  browsable = yes
+```
+* Save smb.conf
 
