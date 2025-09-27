@@ -4,7 +4,8 @@ Revised 25-Sep-16
 
 | | Name | Machine | Comments | MAC Address | IP |
 |-|------|---------|----------|-------------|---:|
-|A| Avondale | Lenovo Laptop | (temporary) |`B8:1E:A4-78:4E:DB`|*129*|
+|A| Avondale | Lenovo Laptop Win10 | (temporary) |`B8:1E:A4-78:4E:DB`|*129*|
+| |Atlanta|Lenovo Laptop UbuStud|temp
 |B| Baylands | 
 |C| Cajon | HP Color Deskjet | |`FC:3F:DB-DD:A3:9F`| 91
 |D| Disney | Dell Desktop | (Hoss’ old) |   | 16
