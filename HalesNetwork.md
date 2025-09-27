@@ -55,5 +55,17 @@ Try on another *nix/*BSD system:
 
 
 
+## Attach 1TB Share
+
+* $ `lsblk` _List Block Devices to find USB drive_
+* Identified `sdb` USB device with shared partition `sdb2`
+* $ `sudo mkdir /mnt/usb_sdb2`
+* $ `sudo mount /dev/sdb2 /mnt/usb_sdb2`
+
+
+
+
+## SMBD & NFS Sharing
+
 
 
