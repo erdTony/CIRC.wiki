@@ -24,10 +24,15 @@
 
 ### Chromium
 
-* 
+* $ `sudo snap install chromium`
 
 
 ### RustDesk
+
+* From `rustdesk.com` select Download
+* From download page, select Ubuntu x86_64, click `Download`
+* $ `cd Downloads`
+* $ `sudo apt install ./rustdesk-1.24.2-x86_64.deb`
 
 ### Git, GitKraken
 
