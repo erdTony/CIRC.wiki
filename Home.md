@@ -10,10 +10,14 @@ for research and development of EclipseIR's facial recognition engine.
   * Fixed IP Address
   * OpenSSH & UFW (Firewall)
   * [RustDesk Server](HalesRustServer)
+  * Attach 1TB Share
+  * SMBD & NFS Access
 
 
 ## Alphabetical
 
 * [Host List](Host%20List)
 * [Network Setup](HalesNetwork)
+* [RustDesk Server](HalesRustServer)
+
 
