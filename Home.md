@@ -13,6 +13,10 @@ for research and development of EclipseIR's facial recognition engine.
   * Attach 1TB Share
   * SMBD & NFS Access
 
+## Ubuntu Studio
+  * [Installation](UbuStudInstall)
+  * [BaseLine](UbuStudBaseLine)
+
 
 ## Alphabetical
 
