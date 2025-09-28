@@ -35,7 +35,7 @@ Revised 25-Sep-16
 |W| Winterhaven | Weather Sensor |   |   | 82
 | |Winchester | Weather Console |   |   | 81
 |X| Xenia |   |  |   |  
-|Y| Yuma | Samsung A15 |   |   | 164
+|Y| Yuma | Samsung Galaxy A15 phone |4GB (530) 560-3116|`00:2B:70-5B:B5:45`|164
 |Z| Zandvoort |   |   |   |  
 |  |  |  | | DHCP 180-199 | 180+
 
