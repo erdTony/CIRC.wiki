@@ -4,7 +4,7 @@ Revised 25-Sep-16
 
 | | Name | Machine | Comments | MAC Address | IP |
 |-|------|---------|----------|-------------|---:|
-|A| Avondale | Lenovo Laptop Win10 | (temporary) |`B8:1E:A4-78:4E:DB`|*129*|
+|A| Avondale | Lenovo Laptop Win10 | (temporary) |`B8:1E:A4-78:4E:DB`|*111*|
 | |Atlanta|Lenovo Laptop UbuStud|temp
 |B| Baylands | 
 |C| Cajon | HP Color Deskjet | |`FC:3F:DB-DD:A3:9F`| 91
@@ -12,26 +12,27 @@ Revised 25-Sep-16
 |E| ElToro | Alexa Echo Show | |`AC:41:6A-67:30:FA`| 51
 |F| Fontana | 
 |G| Gardena | BEC Gateway | tony:adminotto wifi:5EB3E4E9 |`60:03:47-54:13:EE`| 1
-|H| Hales | HP EliteDesk 600 | Lubuntu Hypervisor |`C8:D3:FF:A4:21:9C`| 10
-| | Husets | | Ubuntu Studio Development | | 101
-| | Hanford | | Windows 10 Development | | 102
-| | Hangtown | | Windows 11 Development   |   | 103 |  
+|H| Hales | HP EliteDesk 600 | Lubuntu Hypervisor |`C8:D3:FF:A4:21:9C`| 12
+| | Husets | | Ubuntu Studio Development | | 121
+| | Hanford | | Windows 10 Development | | 122
+| | Hangtown | | Windows 11 Development   |   | 123 |  
 |I| Indianapolis |
 |J| Joliet |   |   |   |  
 |K| Kokomo | Chromebook |   |   |  
 |L| Loudon | HP EliteDesk 600 | (old) |   |  
 |M| Manzanita | Lubu Wireshark Laptop  |Michael's   |   |TBD 
 |N| Nazareth | Fire tablet | Dev Doc Reader (Rose’s) |`10:AE:60-7F:B7:FB`| 143
-|O| Ontario | Lenovo Laptop | (future) |`B8:1E:A9-78:4E:DB`| 121
-| |Oskaloosa |   |   |  
-| |Orlando |   |   |  
+|O| Ontario | Lenovo Laptop | (future) |`B8:1E:A9-78:4E:DB`| 15
+| |Oskaloosa |   |   | 151
+| |Orlando |   |   | 152
+| |OhBoy| | |153
 |P| Pocono | Samsung Galaxy A16 |   |`82:5C:43-0F:72:FD | 162
 |Q| Quechan | Qukenk D105 tablet | 8GB-RAM 64GB And14 Wi5 |`9C:34:DB-04:AA:71`| 142
 |R| Richmond | Nokia G4 5G phone |   |   | 163
 |S| Sears |
 |T| Trenton | T-Mobile RAV6 phone |   |   | 161
 |U| Umatilla | Roku Ultra 6400-X tv |   |`84:EA:ED-14:79:EA`| 61
-|V| Villeneuve | Veido T12 tablet | 2GB-RAM 32GB And10 Wi2 |`B4:AD:1E-37:53:35`| 141
+|V| Villeneuve | Veido T12 tablet | 2GB-RAM 32GB And10 (Bible) |`B4:AD:1E-37:53:35`| 141
 |W| Winterhaven | Weather Sensor |   |   | 82
 | |Winchester | Weather Console |   |   | 81
 |X| Xenia |   |  |   |  
@@ -41,50 +42,29 @@ Revised 25-Sep-16
 
 
 **Race Tracks & Towns:**
-Ahmadi
-Albert
-Algarve
-Aragon
-Bahrain
-Baku
-Catalunya
-Chang
-COTA
-Dubai
-Evergreen
-Fernanda
-Ferrari
-Francorchamps
-Fuji
-Hockenheim
-Igora
-Jeddah
-LasVegas
-Lusail
-MagnyCours
-MarinaBay
-Miami
-Monaco
-Monza
-Mugello
-Nieto
-Nurburgring
-Petronas
-RedBull
-Richard
-Rodriguez
-Shanghai
-Silverstone
-Spa
-Tuzla
-YasMarina
-Yeongam
+
+* Ahmadi, Albert, Algarve, Aragon
+* Bahrain, Baku
+* Catalunya, Chang, COTA
+* Dubai
+* Evergreen
+* Fernanda, Ferrari, Francorchamps, Fuji
+* Hockenheim
+* Igora
+* Jeddah
+* LasVegas, Lusail
+* MagnyCours, MarinaBay, Miami, Monaco, Monza, Mugello
+* Nieto, Nurburgring
+* Petronas
+* RedBull, Richard, Rodriguez
+* Shanghai, Silverstone, Spa
+* Tuzla
+* YasMarina, Yeongam
 
 **Race Drivers:**
-Foyt
+
+* Foyt
 
 **Mountains:**
-Haney
-Saddle
-Shasta
-Soldier
+
+* Haney, Saddle, Shasta, Soldier
