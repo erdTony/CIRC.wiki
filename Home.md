@@ -6,6 +6,7 @@ for research and development of EclipseIR's facial recognition engine.
 
 ## CIRCnet General
 
+* [Host List](Host%20List)
 * [Users](CIRCnetUsers)
 
 ## Hales VM Server
@@ -24,8 +25,11 @@ for research and development of EclipseIR's facial recognition engine.
 
 ## Alphabetical
 
-* [Host List](Host%20List)
-* [Network Setup](HalesNetwork)
-* [RustDesk Server](HalesRustServer)
+* [BaseLine](UbuStudBaseLine), Ubuntu Studio
+* [Host List](Host%20List), CIRCnet
+* [Installation](UbuStudInstall), Ubuntu Studio
+* [Network Setup](HalesNetwork), Hales
+* [RustDesk Server](HalesRustServer), Hales
+* [Users](CIRCnetUsers), CIRCnet
 
 
