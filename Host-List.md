@@ -1,6 +1,6 @@
 # Host List
 ## EclipseRD IMRC Infrastructure
-Revised 25-Sep-16
+Revised 28-Sep-16
 
 | | Name | Machine | Comments | MAC Address | IP |
 |-|------|---------|----------|-------------|---:|
@@ -20,12 +20,12 @@ Revised 25-Sep-16
 |J| Joliet |   |   |   |  
 |K| Kokomo | Chromebook |   |   |  
 |L| Loudon | HP EliteDesk 600 | (old) |   |  
-|M| Manzanita | Lubu Wireshark Laptop  |Michael's   |   |TBD 
+|M| Manzanita | Lubu Wireshark Laptop  |Michael's   |   |19 
 |N| Nazareth | Fire tablet | Dev Doc Reader (Rose’s) |`10:AE:60-7F:B7:FB`| 143
 |O| Ontario | Lenovo Laptop | (future) |`B8:1E:A9-78:4E:DB`| 15
-| |Oskaloosa |   |   | 151
-| |Orlando |   |   | 152
-| |OhBoy| | |153
+| |Oskaloosa |   | |  | 151
+| |Orlando |   | |  | 152
+| |OhBoy| | | |153
 |P| Pocono | Samsung Galaxy A16 |   |`82:5C:43-0F:72:FD | 162
 |Q| Quechan | Qukenk D105 tablet | 8GB-RAM 64GB And14 Wi5 |`9C:34:DB-04:AA:71`| 142
 |R| Richmond | Nokia G4 5G phone |   |   | 163
@@ -39,6 +39,33 @@ Revised 25-Sep-16
 |Y| Yuma | Samsung Galaxy A15 phone |4GB (530) 560-3116|`00:2B:70-5B:B5:45`|164
 |Z| Zandvoort |   |   |   |  
 |  |  |  | | DHCP 180-199 | 180+
+
+**IP Address Allocations**
+
+|Num|Description|Host|
+|---|-----------|----|
+| |192.168.2.0/24||
+|1|Gateway|Gardena|
+|12|DVM|Hales|
+|15|DVM|Ontario|
+|16|Misc Server|Disney|
+|19|Wire Shark|Manzanita|
+|50-59|Alexa Devices||
+|60-69|Multimedia Devices|(Roku)|
+|70-79|||
+|80-89|Weather Devices||
+|90-99|Printers||
+|100-109|||
+|110-119|old laptop|Avondale|
+|120-129|VMs|Hales|
+|130-139|||
+|140-149|Tablets||
+|150-159|VMs|Osky|
+|160-169|Phones||
+|170-179|||
+|180-199|DHCP Pool||
+|200-254|||
+|255|Broadcast||
 
 
 **Race Tracks & Towns:**
