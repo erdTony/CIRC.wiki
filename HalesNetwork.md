@@ -77,3 +77,17 @@ Try on another *nix/*BSD system:
 ```
 * Save smb.conf
 
+### SMB Users
+
+* ...TBD
+
+## RustDesk Client
+
+* Download `rustdesk-v#.#.#-x86_64.deb` from [github](`https://github.com/rustdesk/rustdesk/releases`)
+* $ `sudo apt install ./rustdesk-<version>.deb`
+* Run RustDesk
+  * Click &#8942;, Select Security tab, and press Unlock Security
+  * Select Permanent Password and enter password & confirmation: CIRChales7
+  * Back to Home, Note ID `530 850 204`
+
+
