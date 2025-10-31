@@ -33,6 +33,7 @@ for research and development of EclipseIR's facial recognition engine.
 * [Host List](Host%20List), CIRCnet
 * [Installation](UbuStudInstall), Ubuntu Studio
 * [Network Setup](HalesNetwork), Hales
+* [Qt6-Linux Tony's Preferences](Qt6PrefsTonyNix)
 * [RustDesk Server](HalesRustServer), Hales
 * [Users](CIRCnetUsers), CIRCnet
 
