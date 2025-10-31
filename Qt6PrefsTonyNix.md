@@ -12,6 +12,20 @@
 
 * /Edit/prEferences
 
+### Environment
+
+#### Keyboard
+
+* Run QMake = Ctrl+Q
+  * Conflict: Exit = {nada} _Alt+F4 still works_
+* Delete Line = Ctrl+Alt+Up
+  * Conflict: CopyLineUp = {nada}
+* Rebuild = Ctrl+Shift+B
+  * Conflict: Bookmarks _leave alone by context???_
+  * Conflict: BuildSession = {nada} 
+* All Switch = F2
+* All Open & Follow _in Split_ = Shift+F2 (without Ctrl+ and prefix Ctrl+E)
+
 ### C++
 
 #### File Naming
